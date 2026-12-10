@@ -12,7 +12,7 @@ Any updates will also be there at https://notarift.pages.dev/noterium
 
 You can also look at the files of the project here and see how development is going.
 
-Version 1.1 and higher
+## Version 1.1 and higher
 Version 1.1 is currently in development and will be put back up soon.
 
 The old install link is down and can't be brought back, so please use the new link above.
