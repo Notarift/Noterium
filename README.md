@@ -17,8 +17,8 @@ Version 1.1 is currently in development and will be put back up soon.
 
 The old install link is down and can't be brought back, so please use the new link above.
 
-Disclaimer
+## Disclaimer!
 This Noterium is NOT the same as the 2025 Noterium theme that was taken down because of copyright.
 
-Copyright
+## Copyright
 If you own any piece of code that we use and you don't want us using it, contact us and we will take it down!
