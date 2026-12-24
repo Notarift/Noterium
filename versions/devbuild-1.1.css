@@ -1,5 +1,5 @@
 /*
-  Notrium Theme for Discord
+  Noterium Theme for Discord
   Source: https://notarift.github.io/i/discord/themes/noterium.css
   -----
   Created by: NotaRift(github)
@@ -45,9 +45,9 @@ on1felix(discord) & squeezebtw(discord): (hovering message animation: https://di
   moonself(github): (Role pill background colour: https://raw.githubusercontent.com/moonself/Vencord-Repos/refs/heads/main/Full%20Role%20Pills)
   -https://github.com/moonself
 
-  computing_cat(discord): (Watermark: https://discord.com/channels/1015060230222131221/1028106818368589824/1343833863918718986,
+computing_cat(discord): (Watermark: https://discord.com/channels/1015060230222131221/1028106818368589824/1343833863918718986,
   Vencord discord: https://vencord.dev/discord)
-  - improved by NotaRift(github): https://github.com/NotaRift
+  - improved by NotaRift(github): https://github.com/Notarift
  -----
 */
 /*Nocturnal theme by xcruxiex(github)*/
@@ -72,7 +72,7 @@ on1felix(discord) & squeezebtw(discord): (hovering message animation: https://di
 /*Chat Bubbles by nspc911(github)*/
 @import url("https://blade04208.github.io/ddex4/src/bubbles.css");
 
-/* Role pill background colour by moonself(github)*/
+/*Role pill background colour by moonself(github)*/
 @import url('https://raw.githubusercontent.com/moonself/Vencord-Repos/refs/heads/main/Full%20Role%20Pills');
 
 /*Watermark by computing_cat(discord) improved by NotaRift(github)*/

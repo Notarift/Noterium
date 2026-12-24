@@ -1,0 +1,298 @@
+/**
+ * @name Noterium
+ * @description A super dark discord theme with a lot of settings to play with.
+ * @author Noterium
+ * @version 1.1
+ * @website https://notarift.pages.dev/noterium
+ * @source https://notarift.pages.dev/i/noterium.css
+*/
+
+/*
+refact0r(github): (mitnight Theme: https://refact0r.github.io/midnight-discord/build/midnight.css)
+  - https://github.com/refact0r
+
+on1felix(discord) & squeezebtw(discord): (hovering message animation: https://discord.com/channels/1015060230222131221/1028106818368589824/1392958289184030722,
+- improved by benzeel(discord): https://discord.com/channels/1015060230222131221/1392958289184030722/1425205518888206418
+  Vencord discord: https://vencord.dev/discord)
+
+amozeo(github): (Compact Member List: https://github.com/amozeo/discord-css-snippets/blob/main/snippets/compact-memberlist.css)
+  - improved by cy_brx(discord): https://discord.com/channels/1015060230222131221/1449809484565319997/1579861694983839909,
+  Vencord discord: https://vencord.dev/discord
+
+fckyough(github):(Prettified & Expanded (edited) Message Timestamp:https://github.com/fckyough/css1/blob/main/vcSnippets/prettifiedAndExpandedEditedMessageTimestamp.css)
+ - https://codeberg.org/flak
+- improved by moga: https://codeberg.org/flak/css1/raw/branch/main/vcSnippets/prettifiedAndExpandedEditedMessageTimestamp.css
+
+ davart154(github): (Chat Bar Context Menu: https://davart154.github.io/Themes/Snippets/Chat%20Bar%20Context%20Menu/ChatContextMenuSource.css)
+
+  vitroid(discord): (Swap clan tag and role icon: https://discord.com/channels/1015060230222131221/1028106818368589824/1370866224027668573,
+  Vencord discord: https://vencord.dev/discord)
+  - improved by amiru(discord): https://discord.com/channels/1015060230222131221/1370866224027668573/1373141139422576684,
+  Vencord discord: https://vencord.dev/discord)
+
+nspc911(github): (Chat Bubbles: https://nspc911.github.io/vencord-themes/ChatBubblesKinda.theme.css)
+  - https://github.com/nspc911
+
+moonself(github): (Role pill background colour: https://raw.githubusercontent.com/moonself/Vencord-Repos/refs/heads/main/Full%20Role%20Pills)
+  -https://github.com/moonself
+
+computing_cat(discord): (Watermark: https://discord.com/channels/1015060230222131221/1028106818368589824/1343833863918718986,
+  Vencord discord: https://vencord.dev/discord)
+  - improved by NotaRift(github): https://github.com/Notarift
+*/
+
+/*midnight theme*/
+@import url('https://refact0r.github.io/midnight-discord/build/midnight.css');
+
+/*Prettified & Expanded (edited) Message Timestamp*/
+@import url('https://codeberg.org/flak/css1/raw/branch/main/vcSnippets/prettifiedAndExpandedEditedMessageTimestamp.css');
+
+/*Chat Bar Context Menu by davart154(github)*/
+@import url("https://davart154.github.io/Themes/Snippets/Chat%20Bar%20Context%20Menu/ChatContextMenuSource.css");
+
+/*Chat Bubbles by nspc911(github)*/
+@import url(https://nspc911.github.io/vencord-themes/ChatBubblesKinda.theme.css);
+
+/*Role pill background colour by moonself(github)*/
+@import url('https://raw.githubusercontent.com/moonself/Vencord-Repos/refs/heads/main/Full%20Role%20Pills');
+
+
+body {
+    /* font options */
+    --font: 'figtree';
+    --code-font: '';
+    font-weight: 550;
+
+    /* sizes */
+    --gap: 12px;
+    --divider-thickness: 4px;
+    --border-thickness: 1px;
+
+    /* animation/transition options */
+    --animations: on;
+    --list-item-transition: 0.2s ease;
+    --dms-icon-svg-transition: 0.4s ease;
+    --border-hover-transition: 0.2s ease;
+
+    /* top bar options */
+    --top-bar-height: var(--gap);
+    --top-bar-button-position: titlebar;
+    --top-bar-title-position: off;
+    --subtle-top-bar-title: off;
+
+    /* window controls */
+    --custom-window-controls: off;
+    --window-control-size: 14px;
+
+    /* dms button options */
+    --custom-dms-icon: custom;
+    --dms-icon-svg-url: url('https://refact0r.github.io/midnight-discord/assets/Font_Awesome_5_solid_moon.svg');
+    --dms-icon-svg-size: 95%;
+    --dms-icon-color-before: var(--purple-1);
+    --dms-icon-color-after: var(--white);
+    --custom-dms-background: off;
+    --dms-background-image-url: url('');
+    --dms-background-image-size: cover;
+    --dms-background-color: linear-gradient(70deg, var(--purple-2), var(--purple-3), var(--purple-4));
+
+    /* background image options */
+    --background-image: off;
+    --background-image-url: url('');
+
+    /* transparency/blur options */
+    --transparency-tweaks: on;
+    --remove-bg-layer: off;
+    --panel-blur: on;
+    --blur-amount: 12px;
+    --bg-floating: var(--bg-3);
+
+    /* chatbar options */
+    --custom-chatbar: off;
+    --chatbar-height: 47px;
+
+    /* other options */
+    --small-user-panel: off;
+}
+
+/* color options */
+:root {
+    --colors: on;
+    --text-0: var(--bg-4);
+    --text-1: hsl(270, 60%, 95%);
+    --text-2: hsl(270, 25%, 75%);
+    --text-3: hsl(270, 20%, 65%);
+    --text-4: hsl(270, 15%, 45%);
+    --text-5: hsl(270, 15%, 30%);
+    --bg-1: #1a0333;
+    --bg-2: #150029;
+    --bg-3: #110022;
+    --bg-4: #0a0014;
+    --hover: hsla(270, 80%, 60%, 0.1);
+    --active: hsla(270, 80%, 60%, 0.2);
+    --active-2: hsla(270, 80%, 60%, 0.3);
+    --message-hover: hsla(270, 0%, 0%, 0.1);
+    --accent-1: #6900d1;
+    --accent-2: #7800f1;
+    --accent-3: #bb00c5;
+    --accent-4: #7a00e0;
+    --accent-5: #5a00b0;
+    --accent-new: var(--accent-2);
+    --mention: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 90%) 40%, transparent);
+    --mention-hover: linear-gradient(to right, color-mix(in hsl, var(--accent-2), transparent 95%) 40%, transparent);
+    --reply: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 90%) 40%, transparent);
+    --reply-hover: linear-gradient(to right, color-mix(in hsl, var(--text-3), transparent 95%) 40%, transparent);
+    --online: #009200;
+    --dnd: #f04747;
+    --idle: #faa61a;
+    --streaming: #643da7;
+    --offline: #636b75;
+    --border-light: var(--hover);
+    --border: var(--active);
+    --border-hover: var(--active);
+    --button-border: hsl(270, 0%, 100%, 0.1);
+    --red-1: oklch(75% 0.12 0);
+    --red-2: oklch(70% 0.12 0);
+    --red-3: oklch(65% 0.12 0);
+    --red-4: oklch(60% 0.12 0);
+    --red-5: oklch(55% 0.12 0);
+    --green-1: oklch(75% 0.11 170);
+    --green-2: oklch(70% 0.11 170);
+    --green-3: oklch(65% 0.11 170);
+    --green-4: oklch(60% 0.11 170);
+    --green-5: oklch(55% 0.11 160);
+    --blue-1: oklch(75% 0.1 215);
+    --blue-2: oklch(70% 0.1 215);
+    --blue-3: oklch(65% 0.1 215);
+    --blue-4: oklch(60% 0.1 215);
+    --blue-5: oklch(55% 0.1 215);
+    --yellow-1: oklch(80% 0.11 90);
+    --yellow-2: oklch(75% 0.11 90);
+    --yellow-3: oklch(70% 0.11 90);
+    --yellow-4: oklch(65% 0.11 90);
+    --yellow-5: oklch(60% 0.11 90);
+    --purple-1: #bb00c5;
+    --purple-2: #7800f1;
+    --purple-3: #6900d1;
+    --purple-4: #5a00b0;
+    --purple-5: #4a0090;
+    --background-code: #10021f;
+}
+
+
+
+/* compact member list */
+[class*="content_"] > :is([class*="container_"], [class*="membersWrap_"]):has([class*="members_"]) {
+    width: 64px !important;
+    min-width: 64px !important;
+    max-width: 64px !important;
+    justify-content: flex-start !important;
+    overflow: visible !important;
+    z-index: 2;
+
+    > * {
+        width: 265px !important;
+        min-width: 265px !important;
+        overflow: visible !important;
+        transition: translate 0.25s ease-out;
+    }
+
+    > :hover {
+        translate: -201px 0;
+    }
+
+    > :not(:hover) {
+        [class*="membersGroup_"],
+        [class*="membersGroup_"] [style] {
+            color: transparent !important;
+        }
+    }
+
+    > :hover {
+        [class*="membersGroup_"]::before {
+            background-color: transparent;
+        }
+
+        [class*="memberInner_"] > :not([class*="avatar_"]) {
+            translate: 0 0;
+        }
+    }
+}
+[class*="membersGroup_"] {
+    transition: color 0.25s ease-out;
+
+    &::before {
+        content: "";
+        position: absolute;
+        width: 24px;
+        height: 2px;
+        left: 20px;
+        margin-top: 10px;
+        background-color: var(--channels-default);
+        transition: background-color 0.25s ease-out;
+    }
+}
+[class*="memberInner_"] > :not([class*="avatar_"]) {
+    translate: 8px 0;
+    transition: translate 0.25s ease-out;
+}
+
+/* message hover aim */
+[data-list-item-id*="message"],
+[class*="messageListItem"],
+[id*="message-"],
+li[class*="messageListItem"] {
+    position: relative;
+    z-index: 1;
+    border-radius: var(--wave-border-radius);
+    transition: all 0.3s ease;
+}
+[data-list-item-id*="message"]:hover,
+[class*="messageListItem"]:hover,
+li[class*="messageListItem"]:hover {
+    transform: translateX(6px);
+}
+
+/* Swap Clan Tag and Role Icons */
+[class^="headerText"] {
+    display: inline-flex;
+    & > span:has([class^="roleicon"]){
+        order: 2;
+    }
+    & > span:has([class^="chipletContainerInner"]){
+        order: 3;
+    }
+    & > span[style="display: none;"]{
+        order: 4;
+    }
+    & > .vc-message-decorations-wrapper {
+        order: 5;
+    }
+    & > span:has(> [class^="newMemberBadge"]){
+        order: 6;
+    }
+    & > span:is([class^="botTag"]){
+        order: 7;
+    }
+}
+
+/*Role pill background colour by moonself(github)*/
+:root {
+    --pill-roundness: 16px;
+    --pill-opacity: 30%;
+    --pill-border: true
+}
+
+/*Watermark by computing_cat(discord) improved by NotaRift(github)*/
+.user-profile-sidebar::after {
+    --profile-gradient-start:  color-mix(in oklab, var(--profile-gradient-overlay-color) 100%, var(--profile-gradient-primary-color));
+    --profile-gradient-end:  color-mix(in oklab, var(--profile-gradient-overlay-color) 100%, var(--profile-gradient-secondary-color));
+    content: 
+   "Noterium v1.1 Discord Theme \a" "By @Notarift on Github";
+    white-space: pre;
+    inset: 0;
+    padding: 10px;
+    color: rgb(115, 0, 255);
+    background: linear-gradient(var(--profile-gradient-start), var(--profile-gradient-start) var(--custom-user-profile-banner-height), var(--profile-gradient-end));
+    text-align: center;
+    font-size: 100%;
+}
