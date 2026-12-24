@@ -1,3 +1,4 @@
+<img width=400 src="https://raw.githubusercontent.com/notarift/noterium/master/assets/full.png">
 
 # Noterium Discord Theme
 A super dark Discord theme with a lot of settings to play with.
@@ -11,7 +12,7 @@ Install link: https://notarift.github.io/Noterium/stable.css
 Put the install link in the online themes part of your settings.
 <img width=250 src="https://raw.githubusercontent.com/notarift/noterium/master/assets/install.png">
 
-Any updates will also be there at https://notarift.pages.dev/noterium(Page is in progress)
+Any updates will also be there at https://notarift.pages.dev/noterium (Page is in progress)
 
 You can also look at the files of the project here and see how development is going.
 
