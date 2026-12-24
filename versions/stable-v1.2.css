@@ -287,7 +287,7 @@ li[class*="messageListItem"]:hover {
     --profile-gradient-start:  color-mix(in oklab, var(--profile-gradient-overlay-color) 100%, var(--profile-gradient-primary-color));
     --profile-gradient-end:  color-mix(in oklab, var(--profile-gradient-overlay-color) 100%, var(--profile-gradient-secondary-color));
     content: 
-   "Noterium v1.1 Discord Theme \a" "By @Notarift on Github";
+   "Noterium v1.2 Discord Theme \a" "By @Notarift on Github";
     white-space: pre;
     inset: 0;
     padding: 10px;
