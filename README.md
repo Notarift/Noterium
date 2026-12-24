@@ -5,7 +5,7 @@ Currently in development.
 ## Installation Guide:
 Noterium is created for Vencord, but it should work if you can modify Discord's CSS in any way.
 
-Install link: https://notarift.github.io/noterium/stable.css
+Install link: https://notarift.github.io/Noterium/stable.css
 Put the install link in the online themes part of your settings.
 
 Any updates will also be there at https://notarift.pages.dev/noterium(Page is in progress)
