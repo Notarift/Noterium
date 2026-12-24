@@ -1,4 +1,4 @@
-<img width=800 src="https://raw.githubusercontent.com/notarift/noterium/master/assets/preview.png">
+<img width=400 src="https://raw.githubusercontent.com/notarift/noterium/master/assets/preview.png">
 
 # Noterium Discord Theme
 A super dark Discord theme with a lot of settings to play with.
